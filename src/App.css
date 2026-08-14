@@ -196,3 +196,15 @@ body {
   background-color: #222;
   color: white;
 }
+
+.product-list {
+  display: flex;
+  gap: 15px;
+  padding: 20px;
+}
+.product-item {
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+}
