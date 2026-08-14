@@ -5,7 +5,7 @@ function App() {
   return (
     <div className="app-container">
       <Navbar />
-      <h1>My Awesome App</h1>
+      <h1>My Awesome React App</h1>
     </div>
   );
 }
